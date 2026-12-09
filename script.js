@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 
     const videoFondo = document.createElement("video");
-videoFondo.src = "videos/fondoLoki.mp4"; // Cambia por el nombre de tu video dentro de videos/
+videoFondo.src = "videos/fondoLoki.mp4"; 
 videoFondo.className = "video-fondo-global";
 videoFondo.autoplay = true;
 videoFondo.muted = true;
@@ -81,7 +81,7 @@ document.body.prepend(videoFondo);
 
     /*BOTÓN SIMPLE PLAY / PAUSA PARA UNA SOLA CANCIÓN*/
     const cancionEspecifica = new Audio("Musica/Loki.mp3.mpeg");
-    cancionEspecifica.loop = true; // Cambia a false si no quieres que se repita
+    cancionEspecifica.loop = true; 
     cancionEspecifica.volume = 0.6;
 
     const btnMusica = document.createElement("button");
