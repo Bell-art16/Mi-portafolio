@@ -13,7 +13,8 @@ body {
     background-color: transparent;
     color: #f4f4f6;
     line-height: 1.6;
-    padding-bottom: 110px; /* Espacio para el reproductor de música inferior */
+    padding-bottom: 110px;
+    isolation: isolate;
 }
 
 /*NAVEGACIÓN RESPONSIVE*/
