@@ -308,12 +308,7 @@ img, video {
 }
 
 .clase img{
-    display: block;
-    width: 80%;
-    height: 220px;
-    margin: 0 auto;
-    object-fit: cover;
-    border-radius: 12px;
+    text-align: center;
 }
 
 /*TEXTOS RETRÁCTILES / EXPANDIBLES*/
