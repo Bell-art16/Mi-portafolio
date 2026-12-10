@@ -307,8 +307,13 @@ img, video {
     margin: 0.8rem 0;
 }
 
-.clase img{
-    text-align: center;
+.clase img {
+    display: block;
+    width: 80%;
+    height: 220px;
+    margin: 0 auto;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
 /*TEXTOS RETRÁCTILES / EXPANDIBLES*/
